@@ -53,7 +53,7 @@ El sistema opera a partir de múltiples archivos `.csv`, uno por profesor, que c
 
 ## 2. Propósito del Sistema
 
-InstruMentrics tiene como finalidad:
+SAPEED tiene como finalidad:
 
 1. Proveer métricas descriptivas claras y reproducibles.
 2. Evaluar la consistencia interna del instrumento.
@@ -119,7 +119,7 @@ No deben interpretarse como evidencia causal.
 
 ### 5.1 Construcción de Puntajes por Dimensión
 
-Para cada estudiante \( i \) y dimensión \( D_k \):
+Para cada estudiante $ i $ y dimensión $D_k$:
 
 $$
 D_{k,i} = \frac{1}{J_k} \sum_{j=1}^{J_k} X_{kji}
@@ -127,8 +127,8 @@ $$
 
 donde:
 
-- \( X_{kji} \) es la respuesta al ítem \( j \) de la dimensión \( k \)
-- \( J_k \) es el número de ítems en la dimensión \( k \)
+- $ X_{kji} $ es la respuesta al ítem $ j $ de la dimensión $ k $
+- $ J_k $ es el número de ítems en la dimensión $ k $
 
 ---
 
@@ -140,7 +140,7 @@ $$
 \bar{D}_k^{inst} = \frac{1}{N} \sum_{i=1}^{N} D_{k,i}
 $$
 
-donde \( N \) es el total de estudiantes combinados de todos los profesores.
+donde $ N $ es el total de estudiantes combinados de todos los profesores.
 
 ---
 
@@ -207,7 +207,7 @@ donde:
 
 ## 6. Filosofía del Sistema
 
-InstruMentrics se basa en cinco principios:
+SAPEED se basa en cinco principios:
 
 1. **Transparencia matemática**
 2. **Reproducibilidad**
