@@ -119,7 +119,7 @@ No deben interpretarse como evidencia causal.
 
 ### 5.1 Construcción de Puntajes por Dimensión
 
-Para cada estudiante $ i $ y dimensión $D_k$:
+Para cada estudiante $i$ y dimensión $D_k$:
 
 $$
 D_{k,i} = \frac{1}{J_k} \sum_{j=1}^{J_k} X_{kji}
@@ -127,8 +127,8 @@ $$
 
 donde:
 
-- $ X_{kji} $ es la respuesta al ítem $ j $ de la dimensión $ k $
-- $ J_k $ es el número de ítems en la dimensión $ k $
+- $X_{kji}$ es la respuesta al ítem $j$ de la dimensión $k$
+- $J_k$ es el número de ítems en la dimensión $k$
 
 ---
 
@@ -140,7 +140,7 @@ $$
 \bar{D}_k^{inst} = \frac{1}{N} \sum_{i=1}^{N} D_{k,i}
 $$
 
-donde $ N $ es el total de estudiantes combinados de todos los profesores.
+donde $N$ es el total de estudiantes combinados de todos los profesores.
 
 ---
 
@@ -152,8 +152,8 @@ $$IC_{95}= \bar{D}_k \pm 1.96 \cdot \frac{s_k}{\sqrt{N}}$$
 
 donde:
 
-- $ s_k $ es la desviación estándar de la dimensión $k$
-- $ N $ es el número total de estudiantes
+- $s_k$ es la desviación estándar de la dimensión $k$
+- $N$ es el número total de estudiantes
 
 Este intervalo permite clasificar el desempeño relativo de un profesor respecto a la institución.
 
@@ -170,8 +170,8 @@ $$
 
 donde:
 
-- $ \sigma_j^2 $ = varianza del ítem $ j $
-- $ \sigma_T^2 $ = varianza del puntaje total de la dimensión
+- $\sigma_j^2$ = varianza del ítem $j$
+- $\sigma_T^2$ = varianza del puntaje total de la dimensión
 
 Interpretación típica:
 
@@ -186,7 +186,7 @@ Interpretación típica:
 
 ### 5.5 Modelo Ridge (Regularización)
 
-Para modelar una dimensión objetivo $ Y $ como función de otras dimensiones $X $:
+Para modelar una dimensión objetivo $Y$ como función de otras dimensiones $X$:
 
 $$
 \hat{\beta} = \arg\min_{\beta}
@@ -199,8 +199,8 @@ $$
 
 donde:
 
-- $\lambda $ controla la penalización
-- Valores mayores de $\lambda $ reducen la magnitud de los coeficientes
+- $\lambda$ controla la penalización
+- Valores mayores de $\lambda$ reducen la magnitud de los coeficientes
 - Se selecciona mediante validación cruzada K-fold
 
 ---
